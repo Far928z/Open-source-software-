@@ -11,7 +11,7 @@ ALERT_THRESHOLD=0  # alert if any failed login attempts
 
 mkdir -p "/home/$USER/myproject/docs"
 
-echo "===== Log Analysis Report: $(date) =====" > "$REPORT_FILE"
+echo " Log Analysis Report: $(date) " > "$REPORT_FILE"
 echo "" >> "$REPORT_FILE"
 
 # Count failed login attempts
@@ -38,7 +38,7 @@ fi
 
 
 SAMPLE REPORT
-===== Log Analysis Report: Mon Aug 4 02:00:01 UTC 2025 =====
+Log Analysis Report: Mon Aug 4 02:00:01 UTC 2025 
 
 Number of failed login attempts: 3
 
